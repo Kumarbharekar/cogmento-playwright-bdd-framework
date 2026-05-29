@@ -1,0 +1,684 @@
+2026-04-26 07:53:07 [INFO]: user is on login page
+2026-04-26 07:53:07 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 07:53:11 [INFO]: user entering valid username and password
+2026-04-26 07:53:11 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 07:53:11 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 07:53:11 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 07:53:11 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 07:53:11 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 07:53:11 [INFO]: user clicking on login button
+2026-04-26 07:53:11 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 07:53:11 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 07:53:11 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:11 [INFO]: user clicking on contact link
+2026-04-26 07:53:11 [INFO]: called click on contact link method from pages folder
+2026-04-26 07:53:11 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 07:53:14 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:14 [INFO]: user clicking on create button
+2026-04-26 07:53:14 [INFO]: called click on create button method from pages folder
+2026-04-26 07:53:14 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 07:53:14 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:14 [INFO]: Capturing Test Data from JSON File
+2026-04-26 07:53:14 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 07:53:14 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 07:53:14 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 07:53:14 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 07:53:14 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 07:53:14 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 07:53:14 [INFO]: user clicking on save button
+2026-04-26 07:53:14 [INFO]: called click on save button method from pages folder
+2026-04-26 07:53:14 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 07:53:14 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:15 [INFO]: adding manual waiting time for test cases
+2026-04-26 07:53:18 [INFO]: called capture created contact method from pages folder
+2026-04-26 07:53:18 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 07:53:18 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 07:53:18 [INFO]: user verifing create user name
+2026-04-26 07:53:19 [INFO]: user is on login page
+2026-04-26 07:53:19 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 07:53:22 [INFO]: user entering valid username and password
+2026-04-26 07:53:22 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 07:53:22 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 07:53:22 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 07:53:23 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 07:53:23 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 07:53:23 [INFO]: user clicking on login button
+2026-04-26 07:53:23 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 07:53:23 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 07:53:23 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:23 [INFO]: user clicking on deals link
+2026-04-26 07:53:23 [INFO]: called click on deals link method from deals Page class
+2026-04-26 07:53:23 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 07:53:26 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:26 [INFO]: user clicking on create button
+2026-04-26 07:53:26 [INFO]: called click on create button method from deals Page class
+2026-04-26 07:53:26 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 07:53:26 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:53:26 [INFO]: user capture test data Excel Sheet
+2026-04-26 07:53:26 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 07:53:26 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 07:53:26 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 07:53:26 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 07:53:26 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 07:53:26 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 07:53:27 [INFO]: user clicking on save button
+2026-04-26 07:53:27 [INFO]: called click on save button method from deals Page class
+2026-04-26 07:53:27 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 07:53:27 [INFO]: Clicking on Element ${locator}
+2026-04-26 07:55:17 [INFO]: user is on login page
+2026-04-26 07:55:17 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 07:55:42 [INFO]: user entering valid username and password
+2026-04-26 07:55:42 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 07:55:42 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 07:55:42 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 07:55:52 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 07:55:52 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 07:55:59 [INFO]: user clicking on login button
+2026-04-26 07:55:59 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 07:55:59 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 07:55:59 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 07:56:05 [INFO]: user clicking on contact link
+2026-04-26 07:56:05 [INFO]: called click on contact link method from pages folder
+2026-04-26 07:56:05 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 07:56:07 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 07:56:14 [INFO]: user clicking on create button
+2026-04-26 07:56:14 [INFO]: called click on create button method from pages folder
+2026-04-26 07:56:14 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 07:56:14 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 07:56:18 [INFO]: Capturing Test Data from JSON File
+2026-04-26 07:56:18 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 07:56:18 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 07:56:18 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 07:56:18 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 07:56:20 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 07:56:20 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 07:56:21 [INFO]: user clicking on save button
+2026-04-26 07:56:21 [INFO]: called click on save button method from pages folder
+2026-04-26 07:56:21 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 07:56:22 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 07:56:22 [INFO]: adding manual waiting time for test cases
+2026-04-26 07:56:25 [INFO]: called capture created contact method from pages folder
+2026-04-26 07:56:25 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 07:56:25 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 07:56:26 [INFO]: user verifing create user name
+2026-04-26 07:56:30 [INFO]: user is on login page
+2026-04-26 07:56:30 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 07:56:44 [INFO]: user entering valid username and password
+2026-04-26 07:56:44 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 07:56:44 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 07:56:44 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 07:56:45 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 07:56:45 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 07:56:45 [INFO]: user clicking on login button
+2026-04-26 07:56:45 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 07:56:45 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 07:56:45 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 07:56:46 [INFO]: user clicking on deals link
+2026-04-26 07:56:46 [INFO]: called click on deals link method from deals Page class
+2026-04-26 07:56:46 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 07:56:49 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 07:56:50 [INFO]: user clicking on create button
+2026-04-26 07:56:50 [INFO]: called click on create button method from deals Page class
+2026-04-26 07:56:50 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 07:56:50 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 07:56:50 [INFO]: user capture test data Excel Sheet
+2026-04-26 07:56:50 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 07:56:50 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 07:56:50 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 07:56:50 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 07:56:50 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 07:56:50 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 07:56:50 [INFO]: user clicking on save button
+2026-04-26 07:56:50 [INFO]: called click on save button method from deals Page class
+2026-04-26 07:56:50 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 07:56:50 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:03:52 [INFO]: user is on login page
+2026-04-26 08:03:52 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:03:55 [INFO]: user entering valid username and password
+2026-04-26 08:03:55 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:03:55 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:03:55 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:03:55 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:03:55 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:03:55 [INFO]: user clicking on login button
+2026-04-26 08:03:55 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:03:55 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:03:55 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:03:56 [INFO]: user clicking on contact link
+2026-04-26 08:03:56 [INFO]: called click on contact link method from pages folder
+2026-04-26 08:03:56 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 08:03:58 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 08:03:58 [INFO]: user clicking on create button
+2026-04-26 08:03:58 [INFO]: called click on create button method from pages folder
+2026-04-26 08:03:58 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 08:03:58 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 08:03:59 [INFO]: Capturing Test Data from JSON File
+2026-04-26 08:03:59 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 08:03:59 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 08:03:59 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 08:03:59 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 08:03:59 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 08:03:59 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 08:03:59 [INFO]: user clicking on save button
+2026-04-26 08:03:59 [INFO]: called click on save button method from pages folder
+2026-04-26 08:03:59 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:03:59 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:03:59 [INFO]: adding manual waiting time for test cases
+2026-04-26 08:04:02 [INFO]: called capture created contact method from pages folder
+2026-04-26 08:04:02 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 08:04:02 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 08:04:02 [INFO]: user verifing create user name
+2026-04-26 08:04:04 [INFO]: user is on login page
+2026-04-26 08:04:04 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:04:07 [INFO]: user entering valid username and password
+2026-04-26 08:04:07 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:04:07 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:04:07 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:04:07 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:04:07 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:04:07 [INFO]: user clicking on login button
+2026-04-26 08:04:07 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:04:07 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:04:07 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:04:07 [INFO]: user clicking on deals link
+2026-04-26 08:04:07 [INFO]: called click on deals link method from deals Page class
+2026-04-26 08:04:07 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 08:04:10 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 08:04:10 [INFO]: user clicking on create button
+2026-04-26 08:04:10 [INFO]: called click on create button method from deals Page class
+2026-04-26 08:04:10 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 08:04:10 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 08:04:10 [INFO]: user capture test data Excel Sheet
+2026-04-26 08:04:10 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 08:04:10 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 08:04:10 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 08:04:10 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 08:04:10 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 08:04:10 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 08:04:11 [INFO]: user clicking on save button
+2026-04-26 08:04:11 [INFO]: called click on save button method from deals Page class
+2026-04-26 08:04:11 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:04:11 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:08:19 [INFO]: user is on login page
+2026-04-26 08:08:19 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:08:22 [INFO]: user entering valid username and password
+2026-04-26 08:08:22 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:08:22 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:08:22 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:08:22 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:08:22 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:08:22 [INFO]: user clicking on login button
+2026-04-26 08:08:22 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:08:22 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:08:22 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:08:22 [INFO]: user clicking on contact link
+2026-04-26 08:08:22 [INFO]: called click on contact link method from pages folder
+2026-04-26 08:08:22 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 08:08:24 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 08:08:24 [INFO]: user clicking on create button
+2026-04-26 08:08:24 [INFO]: called click on create button method from pages folder
+2026-04-26 08:08:24 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 08:08:24 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 08:08:25 [INFO]: Capturing Test Data from JSON File
+2026-04-26 08:08:25 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 08:08:25 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 08:08:25 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 08:08:25 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 08:08:25 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 08:08:25 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 08:08:25 [INFO]: user clicking on save button
+2026-04-26 08:08:25 [INFO]: called click on save button method from pages folder
+2026-04-26 08:08:25 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:08:25 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:08:25 [INFO]: adding manual waiting time for test cases
+2026-04-26 08:08:28 [INFO]: called capture created contact method from pages folder
+2026-04-26 08:08:28 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 08:08:28 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 08:08:28 [INFO]: user verifing create user name
+2026-04-26 08:08:30 [INFO]: user is on login page
+2026-04-26 08:08:30 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:08:33 [INFO]: user entering valid username and password
+2026-04-26 08:08:33 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:08:33 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:08:33 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:08:33 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:08:33 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:08:33 [INFO]: user clicking on login button
+2026-04-26 08:08:33 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:08:33 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:08:33 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:08:34 [INFO]: user clicking on deals link
+2026-04-26 08:08:34 [INFO]: called click on deals link method from deals Page class
+2026-04-26 08:08:34 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 08:08:37 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 08:08:37 [INFO]: user clicking on create button
+2026-04-26 08:08:37 [INFO]: called click on create button method from deals Page class
+2026-04-26 08:08:37 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 08:08:37 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 08:08:37 [INFO]: user capture test data Excel Sheet
+2026-04-26 08:08:37 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 08:08:37 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 08:08:37 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 08:08:37 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 08:08:37 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 08:08:37 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 08:08:37 [INFO]: user clicking on save button
+2026-04-26 08:08:37 [INFO]: called click on save button method from deals Page class
+2026-04-26 08:08:37 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:08:37 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:11:42 [INFO]: user is on login page
+2026-04-26 08:11:42 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:11:45 [INFO]: user entering valid username and password
+2026-04-26 08:11:45 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:11:45 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:11:45 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:11:45 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:11:45 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:11:46 [INFO]: user clicking on login button
+2026-04-26 08:11:46 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:11:46 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:11:46 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:11:46 [INFO]: user clicking on contact link
+2026-04-26 08:11:46 [INFO]: called click on contact link method from pages folder
+2026-04-26 08:11:46 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 08:11:48 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 08:11:48 [INFO]: user clicking on create button
+2026-04-26 08:11:48 [INFO]: called click on create button method from pages folder
+2026-04-26 08:11:48 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 08:11:48 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 08:11:49 [INFO]: Capturing Test Data from JSON File
+2026-04-26 08:11:49 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 08:11:49 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 08:11:49 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 08:11:49 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 08:11:49 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 08:11:49 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 08:11:49 [INFO]: user clicking on save button
+2026-04-26 08:11:49 [INFO]: called click on save button method from pages folder
+2026-04-26 08:11:49 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:11:49 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:11:49 [INFO]: adding manual waiting time for test cases
+2026-04-26 08:11:52 [INFO]: called capture created contact method from pages folder
+2026-04-26 08:11:52 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 08:11:52 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 08:11:52 [INFO]: user verifing create user name
+2026-04-26 08:11:55 [INFO]: user is on login page
+2026-04-26 08:11:55 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:11:58 [INFO]: user entering valid username and password
+2026-04-26 08:11:58 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:11:58 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:11:58 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:11:58 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:11:58 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:11:58 [INFO]: user clicking on login button
+2026-04-26 08:11:58 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:11:58 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:11:58 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:11:58 [INFO]: user clicking on deals link
+2026-04-26 08:11:58 [INFO]: called click on deals link method from deals Page class
+2026-04-26 08:11:58 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 08:12:00 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 08:12:01 [INFO]: user clicking on create button
+2026-04-26 08:12:01 [INFO]: called click on create button method from deals Page class
+2026-04-26 08:12:01 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 08:12:01 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 08:12:01 [INFO]: user capture test data Excel Sheet
+2026-04-26 08:12:01 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 08:12:01 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 08:12:01 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 08:12:01 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 08:12:01 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 08:12:01 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 08:12:01 [INFO]: user clicking on save button
+2026-04-26 08:12:01 [INFO]: called click on save button method from deals Page class
+2026-04-26 08:12:01 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:12:01 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:12:33 [INFO]: user is on login page
+2026-04-26 08:12:33 [INFO]: user is on login page
+2026-04-26 08:12:33 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:12:33 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:12:37 [INFO]: user entering valid username and password
+2026-04-26 08:12:37 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:12:37 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:12:37 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:12:37 [INFO]: user clicking on login button
+2026-04-26 08:12:37 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:12:37 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:12:37 [INFO]: user clicking on deals link
+2026-04-26 08:12:37 [INFO]: called click on deals link method from deals Page class
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 08:12:37 [INFO]: user entering valid username and password
+2026-04-26 08:12:37 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:12:37 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:12:37 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:12:37 [INFO]: user clicking on login button
+2026-04-26 08:12:37 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:12:37 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:12:37 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:12:38 [INFO]: user clicking on contact link
+2026-04-26 08:12:38 [INFO]: called click on contact link method from pages folder
+2026-04-26 08:12:38 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 08:12:40 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 08:12:40 [INFO]: user clicking on create button
+2026-04-26 08:12:40 [INFO]: called click on create button method from deals Page class
+2026-04-26 08:12:40 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 08:12:40 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 08:12:40 [INFO]: user capture test data Excel Sheet
+2026-04-26 08:12:40 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 08:12:40 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 08:12:40 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 08:12:40 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 08:12:40 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 08:12:40 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 08:12:40 [INFO]: user clicking on save button
+2026-04-26 08:12:40 [INFO]: called click on save button method from deals Page class
+2026-04-26 08:12:40 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:12:40 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:12:41 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 08:12:41 [INFO]: user clicking on create button
+2026-04-26 08:12:41 [INFO]: called click on create button method from pages folder
+2026-04-26 08:12:41 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 08:12:41 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 08:12:41 [INFO]: Capturing Test Data from JSON File
+2026-04-26 08:12:41 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 08:12:41 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 08:12:41 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 08:12:42 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 08:12:42 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 08:12:42 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 08:12:42 [INFO]: user clicking on save button
+2026-04-26 08:12:42 [INFO]: called click on save button method from pages folder
+2026-04-26 08:12:42 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:12:42 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:12:42 [INFO]: adding manual waiting time for test cases
+2026-04-26 08:12:45 [INFO]: called capture created contact method from pages folder
+2026-04-26 08:12:45 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 08:12:45 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 08:12:45 [INFO]: user verifing create user name
+2026-04-26 08:13:04 [INFO]: user is on login page
+2026-04-26 08:13:04 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:13:04 [INFO]: user is on login page
+2026-04-26 08:13:04 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:13:07 [INFO]: user entering valid username and password
+2026-04-26 08:13:07 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:13:07 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:13:07 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:13:07 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:13:08 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:13:08 [INFO]: user clicking on login button
+2026-04-26 08:13:08 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:13:08 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:13:08 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:13:08 [INFO]: user entering valid username and password
+2026-04-26 08:13:08 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:13:08 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:13:08 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:13:08 [INFO]: user clicking on contact link
+2026-04-26 08:13:08 [INFO]: called click on contact link method from pages folder
+2026-04-26 08:13:08 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 08:13:08 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:13:08 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:13:08 [INFO]: user clicking on login button
+2026-04-26 08:13:08 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:13:08 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:13:08 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:13:08 [INFO]: user clicking on deals link
+2026-04-26 08:13:08 [INFO]: called click on deals link method from deals Page class
+2026-04-26 08:13:08 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 08:13:11 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 08:13:11 [INFO]: user clicking on create button
+2026-04-26 08:13:11 [INFO]: called click on create button method from pages folder
+2026-04-26 08:13:11 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 08:13:11 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 08:13:11 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 08:13:11 [INFO]: Capturing Test Data from JSON File
+2026-04-26 08:13:11 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 08:13:11 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 08:13:11 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 08:13:11 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 08:13:12 [INFO]: user clicking on create button
+2026-04-26 08:13:12 [INFO]: called click on create button method from deals Page class
+2026-04-26 08:13:12 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 08:13:12 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 08:13:12 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 08:13:12 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 08:13:12 [INFO]: user clicking on save button
+2026-04-26 08:13:12 [INFO]: called click on save button method from pages folder
+2026-04-26 08:13:12 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:13:12 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:13:12 [INFO]: user capture test data Excel Sheet
+2026-04-26 08:13:12 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 08:13:12 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 08:13:12 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 08:13:12 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 08:13:12 [INFO]: adding manual waiting time for test cases
+2026-04-26 08:13:12 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 08:13:12 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 08:13:12 [INFO]: user clicking on save button
+2026-04-26 08:13:12 [INFO]: called click on save button method from deals Page class
+2026-04-26 08:13:12 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:13:12 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:13:15 [INFO]: called capture created contact method from pages folder
+2026-04-26 08:13:15 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 08:13:15 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 08:13:15 [INFO]: user verifing create user name
+2026-04-26 08:17:28 [INFO]: user is on login page
+2026-04-26 08:17:28 [INFO]: user is on login page
+2026-04-26 08:17:28 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:17:28 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:17:32 [INFO]: user entering valid username and password
+2026-04-26 08:17:32 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:17:32 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:17:32 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:17:32 [INFO]: Checking Element Visible Status //input[@name='prd']
+2026-04-26 08:17:32 [INFO]: user entering valid username and password
+2026-04-26 08:17:32 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:17:32 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:17:32 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:17:32 [INFO]: Checking Element Visible Status //input[@name='prd']
+2026-04-26 08:18:33 [INFO]: user is on login page
+2026-04-26 08:18:33 [INFO]: user is on login page
+2026-04-26 08:18:33 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:18:33 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:18:36 [INFO]: user entering valid username and password
+2026-04-26 08:18:36 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:18:36 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:18:36 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:18:36 [INFO]: user entering valid username and password
+2026-04-26 08:18:36 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:18:36 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:18:36 [INFO]: Checking Element Visible Status //input[@name='prd']
+2026-04-26 08:18:36 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:18:37 [INFO]: Checking Element Visible Status //input[@name='prd']
+2026-04-26 08:21:44 [INFO]: user is on login page
+2026-04-26 08:21:44 [INFO]: user is on login page
+2026-04-26 08:21:44 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:21:44 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:21:47 [INFO]: user entering valid username and password
+2026-04-26 08:21:47 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:21:47 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:21:47 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:21:47 [INFO]: user entering valid username and password
+2026-04-26 08:21:47 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:21:47 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:21:48 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:21:52 [INFO]: user is on login page
+2026-04-26 08:21:52 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:21:52 [INFO]: user is on login page
+2026-04-26 08:21:52 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:21:55 [INFO]: user entering valid username and password
+2026-04-26 08:21:55 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:21:55 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:21:55 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:21:55 [INFO]: user entering valid username and password
+2026-04-26 08:21:55 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:21:55 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:21:56 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:23:49 [INFO]: user is on login page
+2026-04-26 08:23:49 [INFO]: user is on login page
+2026-04-26 08:23:49 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:23:49 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:23:53 [INFO]: user entering valid username and password
+2026-04-26 08:23:53 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:23:53 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:23:53 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:23:54 [INFO]: user entering valid username and password
+2026-04-26 08:23:54 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:23:54 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:23:54 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:23:58 [INFO]: user is on login page
+2026-04-26 08:23:58 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:23:58 [INFO]: user is on login page
+2026-04-26 08:23:58 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:24:01 [INFO]: user entering valid username and password
+2026-04-26 08:24:01 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:24:01 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:24:01 [INFO]: user entering valid username and password
+2026-04-26 08:24:01 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:24:01 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:24:01 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:24:01 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:24:31 [INFO]: user is on login page
+2026-04-26 08:24:31 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:24:31 [INFO]: user is on login page
+2026-04-26 08:24:31 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:24:35 [INFO]: user entering valid username and password
+2026-04-26 08:24:35 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:24:35 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:24:35 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:24:35 [INFO]: user entering valid username and password
+2026-04-26 08:24:35 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:24:35 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:24:35 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:24:39 [INFO]: user is on login page
+2026-04-26 08:24:39 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:24:40 [INFO]: user is on login page
+2026-04-26 08:24:40 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:24:43 [INFO]: user entering valid username and password
+2026-04-26 08:24:43 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:24:43 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:24:43 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:25:12 [INFO]: user entering valid username and password
+2026-04-26 08:25:12 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:25:12 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:25:12 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:26:29 [INFO]: user is on login page
+2026-04-26 08:26:29 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:26:29 [INFO]: user is on login page
+2026-04-26 08:26:29 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:26:32 [INFO]: user entering valid username and password
+2026-04-26 08:26:32 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:26:32 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:26:32 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:26:32 [INFO]: user entering valid username and password
+2026-04-26 08:26:32 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:26:32 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:26:33 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:26:37 [INFO]: user is on login page
+2026-04-26 08:26:37 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:26:37 [INFO]: user is on login page
+2026-04-26 08:26:37 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:26:40 [INFO]: user entering valid username and password
+2026-04-26 08:26:40 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:26:40 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:26:40 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:26:40 [INFO]: user entering valid username and password
+2026-04-26 08:26:40 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:26:40 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:26:40 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:27:25 [INFO]: user is on login page
+2026-04-26 08:27:25 [INFO]: user is on login page
+2026-04-26 08:27:25 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:27:25 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:27:29 [INFO]: user entering valid username and password
+2026-04-26 08:27:29 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:27:29 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:27:29 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:27:29 [INFO]: user entering valid username and password
+2026-04-26 08:27:29 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:27:29 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:27:29 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:27:33 [INFO]: user is on login page
+2026-04-26 08:27:33 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:27:33 [INFO]: user is on login page
+2026-04-26 08:27:33 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:27:37 [INFO]: user entering valid username and password
+2026-04-26 08:27:37 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:27:37 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:27:37 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:27:37 [INFO]: user entering valid username and password
+2026-04-26 08:27:37 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:27:37 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:27:37 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:28:20 [INFO]: user is on login page
+2026-04-26 08:28:20 [INFO]: user is on login page
+2026-04-26 08:28:20 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:28:20 [INFO]: Opening Environment URL :: https://ui.cogmento.com
+2026-04-26 08:28:24 [INFO]: user entering valid username and password
+2026-04-26 08:28:24 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:28:24 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:28:24 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:28:24 [INFO]: user clicking on login button
+2026-04-26 08:28:24 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:28:24 [INFO]: user entering valid username and password
+2026-04-26 08:28:24 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:28:24 [INFO]: Called Enter Username and Password method from Pages Folders 
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //input[@name='email']
+2026-04-26 08:28:24 [INFO]: Entering values in text box //input[@name='email']
+2026-04-26 08:28:24 [INFO]: user clicking on deals link
+2026-04-26 08:28:24 [INFO]: called click on deals link method from deals Page class
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //a[@href='/deals']
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //input[@name='password']
+2026-04-26 08:28:24 [INFO]: Entering values in text box //input[@name='password']
+2026-04-26 08:28:24 [INFO]: user clicking on login button
+2026-04-26 08:28:24 [INFO]: Called Click on Login button method from Pages Folders 
+2026-04-26 08:28:24 [INFO]: Checking Element Visible Status //div[text()='Login']
+2026-04-26 08:28:25 [INFO]: Clicking on Element //div[text()='Login']
+2026-04-26 08:28:25 [INFO]: user clicking on contact link
+2026-04-26 08:28:25 [INFO]: called click on contact link method from pages folder
+2026-04-26 08:28:25 [INFO]: Checking Element Visible Status //a[@href='/contacts']
+2026-04-26 08:28:27 [INFO]: Clicking on Element //a[@href='/deals']
+2026-04-26 08:28:27 [INFO]: user clicking on create button
+2026-04-26 08:28:27 [INFO]: called click on create button method from deals Page class
+2026-04-26 08:28:27 [INFO]: Checking Element Visible Status //a[@href='/deals/new']
+2026-04-26 08:28:27 [INFO]: Clicking on Element //a[@href='/contacts']
+2026-04-26 08:28:27 [INFO]: Clicking on Element //a[@href='/deals/new']
+2026-04-26 08:28:27 [INFO]: user capture test data Excel Sheet
+2026-04-26 08:28:27 [INFO]: user clicking on create button
+2026-04-26 08:28:27 [INFO]: called click on create button method from pages folder
+2026-04-26 08:28:27 [INFO]: Checking Element Visible Status //a[@href='/contacts/new']
+2026-04-26 08:28:27 [INFO]: User Enteting value in title and descriptions Text box
+2026-04-26 08:28:27 [INFO]: called entering values in title and descriptions method from deals Page class
+2026-04-26 08:28:27 [INFO]: Checking Element Visible Status //input[@name='title']
+2026-04-26 08:28:27 [INFO]: Clicking on Element //a[@href='/contacts/new']
+2026-04-26 08:28:27 [INFO]: Entering values in text box //input[@name='title']
+2026-04-26 08:28:28 [INFO]: Checking Element Visible Status //textarea[@name='description']
+2026-04-26 08:28:28 [INFO]: Entering values in text box //textarea[@name='description']
+2026-04-26 08:28:28 [INFO]: user clicking on save button
+2026-04-26 08:28:28 [INFO]: called click on save button method from deals Page class
+2026-04-26 08:28:28 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:28:28 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:28:28 [INFO]: Capturing Test Data from JSON File
+2026-04-26 08:28:28 [INFO]: User Entering value in firstname and last name text box
+2026-04-26 08:28:28 [INFO]: called enter firstname and lastname method from pages folder
+2026-04-26 08:28:28 [INFO]: Checking Element Visible Status //input[@name='first_name']
+2026-04-26 08:28:28 [INFO]: Entering values in text box //input[@name='first_name']
+2026-04-26 08:28:28 [INFO]: Checking Element Visible Status //input[@name='last_name']
+2026-04-26 08:28:28 [INFO]: Entering values in text box //input[@name='last_name']
+2026-04-26 08:28:28 [INFO]: user clicking on save button
+2026-04-26 08:28:28 [INFO]: called click on save button method from pages folder
+2026-04-26 08:28:28 [INFO]: Checking Element Visible Status //button[text()='Save']
+2026-04-26 08:28:29 [INFO]: Clicking on Element //button[text()='Save']
+2026-04-26 08:28:29 [INFO]: adding manual waiting time for test cases
+2026-04-26 08:28:32 [INFO]: called capture created contact method from pages folder
+2026-04-26 08:28:32 [INFO]: Checking Element Visible Status //span[@class='selectable ']
+2026-04-26 08:28:32 [INFO]: Capture element physical Text //span[@class='selectable ']
+2026-04-26 08:28:32 [INFO]: user verifing create user name

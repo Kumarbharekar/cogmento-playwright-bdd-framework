@@ -1,0 +1,23 @@
+{
+  "name": "cogmento-final-playwrigth-bdd-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {
+    "allure-playwright": "^3.7.1",
+    "dotenv": "^17.4.2",
+    "faker": "^6.6.6",
+    "playwright-bdd": "^8.5.0",
+    "winston": "^3.19.0",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {}
+}

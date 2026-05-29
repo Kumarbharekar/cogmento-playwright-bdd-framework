@@ -1,0 +1,67 @@
+{"level":"info","message":"user is on login page","timestamp":"2026-04-26T02:21:11.304Z"}
+{"level":"info","message":"Opening Environment URL :: https://ui.cogmento.com","timestamp":"2026-04-26T02:21:11.309Z"}
+{"level":"info","message":"user entering valid username and password","timestamp":"2026-04-26T02:21:14.747Z"}
+{"level":"info","message":"Called Enter Username and Password method from Pages Folders ","timestamp":"2026-04-26T02:21:14.748Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='email']","timestamp":"2026-04-26T02:21:14.749Z"}
+{"level":"info","message":"Entering values in text box //input[@name='email']","timestamp":"2026-04-26T02:21:14.798Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='password']","timestamp":"2026-04-26T02:21:14.890Z"}
+{"level":"info","message":"Entering values in text box //input[@name='password']","timestamp":"2026-04-26T02:21:14.935Z"}
+{"level":"info","message":"user clicking on login button","timestamp":"2026-04-26T02:21:15.048Z"}
+{"level":"info","message":"Called Click on Login button method from Pages Folders ","timestamp":"2026-04-26T02:21:15.050Z"}
+{"level":"info","message":"Checking Element Visible Status //div[text()='Login']","timestamp":"2026-04-26T02:21:15.052Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:15.116Z"}
+{"level":"info","message":"user clicking on contact link","timestamp":"2026-04-26T02:21:15.214Z"}
+{"level":"info","message":"called click on contact link method from pages folder","timestamp":"2026-04-26T02:21:15.215Z"}
+{"level":"info","message":"Checking Element Visible Status //a[@href='/contacts']","timestamp":"2026-04-26T02:21:15.215Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:18.118Z"}
+{"level":"info","message":"user clicking on create button","timestamp":"2026-04-26T02:21:18.377Z"}
+{"level":"info","message":"called click on create button method from pages folder","timestamp":"2026-04-26T02:21:18.378Z"}
+{"level":"info","message":"Checking Element Visible Status //a[@href='/contacts/new']","timestamp":"2026-04-26T02:21:18.378Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:18.396Z"}
+{"level":"info","message":"Capturing Test Data from JSON File","timestamp":"2026-04-26T02:21:18.678Z"}
+{"level":"info","message":"User Entering value in firstname and last name text box","timestamp":"2026-04-26T02:21:18.679Z"}
+{"level":"info","message":"called enter firstname and lastname method from pages folder","timestamp":"2026-04-26T02:21:18.679Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='first_name']","timestamp":"2026-04-26T02:21:18.680Z"}
+{"level":"info","message":"Entering values in text box //input[@name='first_name']","timestamp":"2026-04-26T02:21:18.730Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='last_name']","timestamp":"2026-04-26T02:21:18.854Z"}
+{"level":"info","message":"Entering values in text box //input[@name='last_name']","timestamp":"2026-04-26T02:21:18.915Z"}
+{"level":"info","message":"user clicking on save button","timestamp":"2026-04-26T02:21:19.022Z"}
+{"level":"info","message":"called click on save button method from pages folder","timestamp":"2026-04-26T02:21:19.022Z"}
+{"level":"info","message":"Checking Element Visible Status //button[text()='Save']","timestamp":"2026-04-26T02:21:19.023Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:19.054Z"}
+{"level":"info","message":"adding manual waiting time for test cases","timestamp":"2026-04-26T02:21:19.184Z"}
+{"level":"info","message":"called capture created contact method from pages folder","timestamp":"2026-04-26T02:21:22.213Z"}
+{"level":"info","message":"Checking Element Visible Status //span[@class='selectable ']","timestamp":"2026-04-26T02:21:22.214Z"}
+{"level":"info","message":"Capture element physical Text //span[@class='selectable ']","timestamp":"2026-04-26T02:21:22.228Z"}
+{"level":"info","message":"user verifing create user name","timestamp":"2026-04-26T02:21:22.240Z"}
+{"level":"info","message":"user is on login page","timestamp":"2026-04-26T02:21:23.751Z"}
+{"level":"info","message":"Opening Environment URL :: https://ui.cogmento.com","timestamp":"2026-04-26T02:21:23.752Z"}
+{"level":"info","message":"user entering valid username and password","timestamp":"2026-04-26T02:21:27.047Z"}
+{"level":"info","message":"Called Enter Username and Password method from Pages Folders ","timestamp":"2026-04-26T02:21:27.047Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='email']","timestamp":"2026-04-26T02:21:27.047Z"}
+{"level":"info","message":"Entering values in text box //input[@name='email']","timestamp":"2026-04-26T02:21:27.073Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='password']","timestamp":"2026-04-26T02:21:27.139Z"}
+{"level":"info","message":"Entering values in text box //input[@name='password']","timestamp":"2026-04-26T02:21:27.174Z"}
+{"level":"info","message":"user clicking on login button","timestamp":"2026-04-26T02:21:27.244Z"}
+{"level":"info","message":"Called Click on Login button method from Pages Folders ","timestamp":"2026-04-26T02:21:27.245Z"}
+{"level":"info","message":"Checking Element Visible Status //div[text()='Login']","timestamp":"2026-04-26T02:21:27.245Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:27.289Z"}
+{"level":"info","message":"user clicking on deals link","timestamp":"2026-04-26T02:21:27.389Z"}
+{"level":"info","message":"called click on deals link method from deals Page class","timestamp":"2026-04-26T02:21:27.389Z"}
+{"level":"info","message":"Checking Element Visible Status //a[@href='/deals']","timestamp":"2026-04-26T02:21:27.389Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:30.323Z"}
+{"level":"info","message":"user clicking on create button","timestamp":"2026-04-26T02:21:30.523Z"}
+{"level":"info","message":"called click on create button method from deals Page class","timestamp":"2026-04-26T02:21:30.524Z"}
+{"level":"info","message":"Checking Element Visible Status //a[@href='/deals/new']","timestamp":"2026-04-26T02:21:30.524Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:30.545Z"}
+{"level":"info","message":"user capture test data Excel Sheet","timestamp":"2026-04-26T02:21:30.773Z"}
+{"level":"info","message":"User Enteting value in title and descriptions Text box","timestamp":"2026-04-26T02:21:30.817Z"}
+{"level":"info","message":"called entering values in title and descriptions method from deals Page class","timestamp":"2026-04-26T02:21:30.817Z"}
+{"level":"info","message":"Checking Element Visible Status //input[@name='title']","timestamp":"2026-04-26T02:21:30.817Z"}
+{"level":"info","message":"Entering values in text box //input[@name='title']","timestamp":"2026-04-26T02:21:30.837Z"}
+{"level":"info","message":"Checking Element Visible Status //textarea[@name='description']","timestamp":"2026-04-26T02:21:30.892Z"}
+{"level":"info","message":"Entering values in text box //textarea[@name='description']","timestamp":"2026-04-26T02:21:30.930Z"}
+{"level":"info","message":"user clicking on save button","timestamp":"2026-04-26T02:21:31.072Z"}
+{"level":"info","message":"called click on save button method from deals Page class","timestamp":"2026-04-26T02:21:31.073Z"}
+{"level":"info","message":"Checking Element Visible Status //button[text()='Save']","timestamp":"2026-04-26T02:21:31.073Z"}
+{"level":"info","message":"Clicking on Element ${locator}","timestamp":"2026-04-26T02:21:31.119Z"}

@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7664","Validate create new deals functionality","","2026-04-25","passed","2026-04-25","Test Cogmento Application","features\cogmento.feature.spec.js","",""
+"","11958","Validate create new contact functionality","","2026-04-25","passed","2026-04-25","Test Cogmento Application","features\cogmento.feature.spec.js","",""
